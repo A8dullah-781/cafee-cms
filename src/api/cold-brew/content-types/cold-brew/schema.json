@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cold_brews",
+  "info": {
+    "singularName": "cold-brew",
+    "pluralName": "cold-brews",
+    "displayName": "ColdBrew"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Espresso": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "price": {
+      "type": "decimal"
+    }
+  }
+}
